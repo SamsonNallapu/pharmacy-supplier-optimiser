@@ -1,0 +1,65 @@
+[
+  {
+    "name": "AAH Wholesale",
+    "delivery_fee": 4.95,
+    "free_delivery_over": 75.0,
+    "min_order_value": 25.0,
+    "price_list": "data/suppliers/aah_wholesale.csv"
+  },
+  {
+    "name": "Alliance Direct",
+    "delivery_fee": 5.5,
+    "free_delivery_over": 100.0,
+    "min_order_value": 30.0,
+    "price_list": "data/suppliers/alliance_direct.csv"
+  },
+  {
+    "name": "Phoenix Supplies",
+    "delivery_fee": 3.95,
+    "free_delivery_over": 60.0,
+    "min_order_value": 20.0,
+    "price_list": "data/suppliers/phoenix_supplies.csv"
+  },
+  {
+    "name": "Medico Trading",
+    "delivery_fee": 6.0,
+    "free_delivery_over": 120.0,
+    "min_order_value": 40.0,
+    "price_list": "data/suppliers/medico_trading.csv"
+  },
+  {
+    "name": "Bestway Pharma",
+    "delivery_fee": 4.5,
+    "free_delivery_over": 80.0,
+    "min_order_value": 25.0,
+    "price_list": "data/suppliers/bestway_pharma.csv"
+  },
+  {
+    "name": "Sigma Healthcare",
+    "delivery_fee": 5.0,
+    "free_delivery_over": 90.0,
+    "min_order_value": 35.0,
+    "price_list": "data/suppliers/sigma_healthcare.csv"
+  },
+  {
+    "name": "DE Pharma Direct",
+    "delivery_fee": 3.5,
+    "free_delivery_over": 50.0,
+    "min_order_value": 15.0,
+    "price_list": "data/suppliers/de_pharma_direct.csv"
+  },
+  {
+    "name": "Lexon Wholesale",
+    "delivery_fee": 4.25,
+    "free_delivery_over": 70.0,
+    "min_order_value": 20.0,
+    "price_list": "data/suppliers/lexon_wholesale.csv"
+  },
+  {
+    "name": "Trident Pharm",
+    "delivery_fee": 5.95,
+    "free_delivery_over": 110.0,
+    "min_order_value": 30.0,
+    "price_list": "data/suppliers/trident_pharm.csv"
+  }
+]
